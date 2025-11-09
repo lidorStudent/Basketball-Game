@@ -1,13 +1,13 @@
 {
-  "name": "cg_ex5",
+  "name": "basketball-game",
   "version": "1.0.0",
-  "description": "exercise 5 in Computer Graphics course",
+  "description": "lidor's basketball game",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "index.js"
   },
-  "author": "Dan Pollak",
+  "author": "Lidor Amraby",
   "type": "module",
   "license": "MIT",
   "dependencies": {
